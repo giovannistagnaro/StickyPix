@@ -1,0 +1,290 @@
+/*
+body {
+    font-family: 'Arial', sans-serif;
+    margin: 0;
+    padding: 20px;
+    background-color: white; 
+  }
+  
+  h1 {
+    color: #D35CFF;
+    text-align: center;
+    font-size: 3em;
+  }
+
+  h2 {
+    text-align: center;
+  }
+
+  input[type="text"], input[type="file"] {
+    width: 95%; 
+    padding: 10px;
+    margin: auto;
+    display: block; 
+    border: none;
+    border-bottom: 2px solid #C9E4E7;
+    background-color: pink; 
+    color: #2C302E;
+    font-size: 1.5em;
+    text-align: center;
+  }
+  
+  
+  /* input[type="text"] {
+    width: 95%;
+    padding: 10px;
+    display: block;
+    border: none;
+    border-bottom: 2px solid #C9E4E7; 
+    background-color: pink; 
+    color: #2C302E;
+    font-size: 1.5em;
+    text-align: center;
+  } 
+
+
+  button {
+    background-color: #D35CFF;
+    color: #FFEBD6; 
+    border: none;
+    padding: 15px 30px;
+    display: block;
+    margin: 20px auto;
+    cursor: pointer;
+    font-size: 1.5em;
+    transition: background-color 0.3s;
+  }
+  
+  button:hover {
+    background-color: #C9E4E7; 
+  }
+  
+  @keyframes buttonPulse {
+    0% { transform: scale(1); }
+    50% { transform: scale(1.05); }
+    100% { transform: scale(1); }
+  }
+  
+  button:focus {
+    animation: buttonPulse 1s infinite;
+  }
+
+  output{
+    width: 100%;
+    min-height: 150px;
+    display: flex;
+    justify-content: flex-start;
+    flex-wrap: wrap;
+    gap: 15px;
+    position: relative;
+    border-radius: 5px;
+  }
+  
+  output .image{
+    height: 150px;
+    border-radius: 5px;
+    box-shadow: 0 0 5px rgba(0, 0, 0, 0.15);
+    overflow: hidden;
+    position: relative;
+  }
+  
+  output .image img{
+    height: 100%;
+    width: 100%;
+  }
+  
+  output .image span {
+    position: absolute;
+    top: -4px;
+    right: 4px;
+    cursor: pointer;
+    font-size: 22px;
+    color: white;
+  }
+  
+  output .image span:hover {
+    opacity: 0.8;
+  }
+  
+  output .span--hidden{
+    visibility: hidden;
+  }
+
+.container {
+  display: flex;
+  justify-content: space-around;
+  align-items: stretch;
+  padding: 20px;
+}
+
+.container > div {
+  display: flex;
+  flex-direction: column;
+  align-items: center; 
+  flex: 1; 
+  margin: 10px;
+  padding: 20px;
+  border-radius: 8px;
+  outline: 5px dotted pink;
+}
+/*   
+.container {
+    display: flex;
+    align-items: stretch;
+    justify-content: space-around;
+    padding: 20px;
+}
+
+.container > div {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  flex: 1; 
+  margin: 10px; 
+  padding: 20px;
+  border-radius: 8px;
+  outline: 5px dotted pink;
+} 
+
+input[type="file"] {
+  align-items: center;
+}
+
+.custom-file-upload {
+  border: 1px solid #ccc;
+  display: inline-block;
+  padding: 6px 12px;
+  cursor: pointer;
+} 
+*/
+
+body {
+  font-family: 'Arial', sans-serif;
+  margin: 0;
+  padding: 20px;
+  background-color: #f5e1fc; 
+}
+
+h1 {
+  color: #D35CFF;
+  text-align: center;
+  font-size: 4em;
+}
+
+h2 {
+  text-align: center;
+}
+
+.container {
+  display: flex;
+  justify-content: space-around;
+  align-items: stretch;
+  padding: 20px;
+}
+
+.container > div {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  background-color: #a66ec2;
+  flex: 1; 
+  margin: 10px;
+  padding: 20px;
+  border-radius: 8px;
+  outline: 5px solid rgb(237, 192, 255);
+  box-sizing: border-box; 
+}
+
+input[type="text"], input[type="file"] {
+  width: 95%;
+  padding: 10px;
+  margin: auto;
+  display: block;
+  border: none;
+  border-bottom: 2px solid #C9E4E7;
+  background-color: #C9E4E7;
+  color: #2C302E;
+  font-size: 1.5em;
+  text-align: center;
+}
+
+/* .custom-file-upload {
+  display: block;
+  width: 95%; 
+  padding: 10px;
+  margin: auto;
+  background-color: pink;
+  text-align: center;
+  color: #2C302E;
+  cursor: pointer;
+  border: none;
+  border-bottom: 2px solid #C9E4E7;
+} */
+
+button {
+  background-color: #f2dcfc;
+  color: #d62fd0; 
+  border: none;
+  border-radius: 10px;
+  padding: 15px 30px;
+  display: block;
+  margin: 20px auto;
+  cursor: pointer;
+  font-size: 1.5em;
+  transition: background-color 0.3s;
+}
+
+button:hover {
+  background-color: #C9E4E7;
+}
+
+button:focus {
+  animation: buttonPulse 1s infinite;
+}
+
+@keyframes buttonPulse {
+  0% { transform: scale(1); }
+  50% { transform: scale(1.05); }
+  100% { transform: scale(1); }
+}
+
+output {
+  width: 100%;
+  min-height: 150px;
+  display: flex;
+  justify-content: flex-start;
+  flex-wrap: wrap;
+  gap: 15px;
+  position: relative;
+  border-radius: 5px;
+}
+
+output .image {
+  height: 150px;
+  border-radius: 5px;
+  box-shadow: 0 0 5px rgba(0, 0, 0, 0.15);
+  overflow: hidden;
+  position: relative;
+}
+
+output .image img {
+  height: 100%;
+  width: 100%;
+}
+
+output .image span {
+  position: absolute;
+  top: -4px;
+  right: 4px;
+  cursor: pointer;
+  font-size: 22px;
+  color: white;
+}
+
+output .image span:hover {
+  opacity: 0.8;
+}
+
+output .span--hidden {
+  visibility: hidden;
+}

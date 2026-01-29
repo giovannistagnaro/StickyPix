@@ -1,0 +1,68 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Gym Queue Admin Dashboard</title>
+    <link rel="icon" type="image/png" href="static/dumbbell.png">
+    <style>
+        body {
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            background-color: #D7DFD1;
+            font-family: 'Courier New', Courier, monospace;
+            padding: 3% 5%;
+        }
+        section {
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+        }
+        section button {
+            width: 10vw;
+            margin-top: 10px;
+            font-family: 'Courier New', Courier, monospace;
+        }
+        form {
+            display:  none;
+        }
+
+        .submit_button {
+            font-family: 'Courier New', Courier, monospace;
+        }
+
+    </style>
+</head>
+<body>
+    <h1>Gym Queue Admin Dashboard</h1>
+    {# loop through the records and render them #}
+    {% for user in users %}
+    <div class='row' data-id='{{ user[0] }}'>
+        <span> {{ user[0] }} </span>
+        <span> {{ user[1] }} </span>
+        <span> {{ user[2] }} </span>
+        <span> {{ user[3] }} </span>
+        <span> {{ user[4] }}</span>
+        <span class='edit_button' title='Edit user'> &#x270e; </span>
+        <span class='delete_button' title='Delete user'> &#x232b; </span>
+    </div>
+    {% endfor %}
+
+    <section>
+        <h2>Ready to Revolutionize the Gym?</h2>
+        <button id="create">Add Machine</button>
+        <form action="/create-machine" method="post">
+            <fieldset>
+                <legend>Add a Machine</legend>
+                <label>
+                    Machine Name: <input type="text" name="machine name">
+                </label> <br><br>
+                <input type="submit" class="submit_button"> <br>
+            </fieldset>
+        </form>
+    </section>
+    <br>
+    </div>
+    <script src="static/admin.js"></script>
+</body>
+</html>

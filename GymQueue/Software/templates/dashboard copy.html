@@ -1,0 +1,64 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Dashboard</title>
+    <link rel="stylesheet" href="static/main.css">
+    <link rel="icon" type="image/png" href="static/dumbbell.png">
+</head>
+<body>
+    <h1>Gym Dashboard</h1>
+    <h2>Your Currently Queued Machines</h2>
+    <!-- {# loop through the records and render them #} -->
+    {% for user in users %}
+    <div class='row' data-id='{{ user[0] }}'>
+        <span> {{ user[0] }} </span>
+        <span> {{ user[1] }} </span>
+        <span> {{ user[2] }} </span>
+        <span> {{ user[3] }} </span>
+        <span> {{ user[4] }}</span>
+        <span class='edit_button' title='Edit user'> &#x270e; </span>
+        <span class='delete_button' title='Delete user'> &#x232b; </span>
+    </div>
+    {% endfor %}
+    <h2>Browse All Machines</h2>
+    <div class="machine-selection">
+        <button class="machine-button">Leg Press</button>
+        <button class="machine-button">Smith Machine</button>
+        <button class="machine-button">Abductor Machine</button>
+        </form>
+    </div> 
+    <h2>Build Your Routine</h2>
+    <br><br>
+    <!-- <div class="graph-form">
+        <h2>Generate a Graph:</h2>
+        <form id="generate-graph">
+            <label for="location">Location: </label>
+            <select id="location" class="form">
+                <option value="Jacobs Hall">Jacobs Hall</option>
+                <option value="Pepper Canyon Hall">Pepper Canyon Hall</option>
+                <option value="RIMAC">RIMAC</option>
+                <option value="Franklin Antonio Hall">Franklin Antonio Hall</option>
+                <option value="Warren Lecture Hall">Warren Lecture Hall</option>
+            </select><br><br>
+            <label for="sensor">Sensor Type: </label>
+
+            <select id="sensor" class="form">
+                <option value="light">Light</option>
+                <option value="pressure">Air Pressure</option>
+                <option value="temperature">Temperature</option>
+                <option value="humidity">Humidity</option>
+            </select><br><br>
+
+            <label for="start-time">Start Time:</label>
+            <input type="time" id="start-time" name="start-time" class="form"><br><br>
+            <label for="end-time">End Time:</label>
+            <input type="time" id="end-time" name="end-time" class="form"><br><br>
+
+            <input type="submit" value="Generate" class="form">
+        </form>
+    </div> <br><br> -->
+
+</body>
+</html>

@@ -1,0 +1,31 @@
+body{
+    padding: 3% 5%;
+    font-family: 'Courier New', Courier, monospace;
+    background-color: #D7DFD1;
+}
+.form{
+    font-family: 'Courier New', Courier, monospace;
+}
+.graph-form{
+    background-color: #c6baad;
+    padding: 2%;
+    border-radius: 20px;
+}
+.graph{
+    width: 800px;
+    font-family: 'Courier New', Courier, monospace;
+    text-align: center;
+    padding: 3%;
+    border-radius: 30px;
+    background-color: #f9f9f98a;
+}
+.inference{
+    width: 500 px;
+    background-color: #f9f9f98a;
+}
+
+.your_queue_container{
+    background-color: #93a188;
+    padding: 2%;
+    border-radius: 20px;
+}
